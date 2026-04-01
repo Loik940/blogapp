@@ -23,7 +23,7 @@ const Login = () => {
             } else {
                 setError(data.message || 'Échec de la connexion');
             }
-        } catch (err) {
+        } catch (_err) {
             setError('Une erreur s\'est produite');
         }
     };

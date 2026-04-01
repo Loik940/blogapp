@@ -14,7 +14,7 @@ const authAdmin = (req, res, next) => {
         }
         req.user = decoded;
         next();
-    } catch (error) {
+    } catch (_error) {
         res.status(401).json({ message: 'Jeton non valide' });
     }
 };

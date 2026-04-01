@@ -1,0 +1,32 @@
+
+> blog-app@0.0.0 lint
+> eslint .
+
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\middleware\authAdmin.js
+  17:14  error  '_error' is defined but never used  no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\middleware\errorHandler.js
+  1:38  error  '_next' is defined but never used  no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\routes\posts.js
+  35:18  error  '_e' is defined but never used  no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\src\components\blog\CommentsSection.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  7:62  error  '_onDeleteComment' is defined but never used                                   no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\src\pages\Article.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\src\pages\Blog.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\src\pages\admin\Login.jsx
+  26:18  error  '_err' is defined but never used  no-unused-vars
+
+C:\Users\Loïk TGN\.gemini\antigravity\scratch\blog-app\utils\seedFromJson.js
+  30:25  error  'id' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+✖ 9 problems (9 errors, 0 warnings)
+

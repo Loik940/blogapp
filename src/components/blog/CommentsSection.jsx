@@ -4,14 +4,14 @@ import Button from '../ui/Button';
 import { formatDate } from '../../utils/formatDate';
 import { MessageSquare, Trash2, Reply } from 'lucide-react';
 
-const CommentsSection = ({ postId, comments, onCommentAdded, onDeleteComment }) => {
+const CommentsSection = ({ postId, comments, onCommentAdded, _onDeleteComment }) => {
     const [newComment, setNewComment] = useState({ name: '', text: '' });
     const [replyingTo, setReplyingTo] = useState(null);
     const [replyText, setReplyText] = useState({ name: '', text: '' });
     const [loading, setLoading] = useState(false);
 
     // Simulated user ID for demo purposes (in a real app, this comes from auth context)
-    const currentUserId = "user_" + Math.random().toString(36).substr(2, 9);
+    const _currentUserId = "user_" + Math.random().toString(36).substr(2, 9);
     // Note: For a real app, we'd need a way to persist this ID or use real auth.
     // For this demo, we'll let the user type their name, and we'll generate an ID for the session/request?
     // Actually, the backend requires userId. Let's just generate one if not present in localStorage.

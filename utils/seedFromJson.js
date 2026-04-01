@@ -27,7 +27,7 @@ const seedFromJson = async () => {
             // We can drop 'id' as MongoDB handles _id
 
             const postsToInsert = posts.map(post => {
-                const { id, ...rest } = post;
+                const { id: _id, ...rest } = post;
                 return {
                     ...rest,
                     likes: 0,

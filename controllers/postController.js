@@ -185,7 +185,7 @@ export const replyComment = async (req, res, next) => {
 // @access  Public (Owner) or Admin
 export const deleteComment = async (req, res, next) => {
     try {
-        const { userId, role } = req.body; // In a real app, userId/role would come from auth middleware usually, but per requirements this is mixed public/protected.
+        const { userId: _userId, role: _role } = req.body; // In a real app, userId/role would come from auth middleware usually, but per requirements this is mixed public/protected.
         // Wait, for public delete, we need to know who is deleting.
         // The requirement says: "autorisé si userId match OU admin"
         // For admin, we have authAdmin, but for user, we don't have a token for everything.

@@ -32,7 +32,7 @@ const optionalAuth = (req, res, next) => {
         try {
             const decoded = jwt.verify(token, process.env.JWT_SECRET || 'secret');
             req.user = decoded;
-        } catch (e) {
+        } catch (_e) {
             // Invalid token, just ignore and treat as guest
         }
     }
@@ -47,7 +47,7 @@ router.delete('/posts/:postId/comments/:commentId/replies/:replyId', optionalAut
 router.post('/admin/login', (req, res) => {
     // Simple hardcoded check as per plan
     const { password } = req.body;
-    if (password === (process.env.ADMIN_PASSWORD || 'loik255')) {
+    if (password === (process.env.ADMIN_PASSWORD || 'blogloik255')) {
         const token = jwt.sign({ role: 'admin' }, process.env.JWT_SECRET || 'secret', { expiresIn: '30d' });
         res.json({ token });
     } else {
